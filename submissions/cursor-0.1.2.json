@@ -1,0 +1,57 @@
+{
+  "changelog": "Ship the official Cursor connector mark and artwork documentation, and refresh Rust dependencies to clear transitive advisories.",
+  "package": {
+    "kind": "provider",
+    "package": {
+      "agent": {
+        "description": "External Cadencr provider connector for the Cursor Agent CLI (ACP proxy)",
+        "distribution": {
+          "binary": {
+            "darwin-aarch64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.2/provider-cursor-0.1.2-darwin-aarch64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "80e0a683fdb57b013c478c331a99e200ca5c1018a6aa60eec2718ca43f94f2d8"
+            },
+            "darwin-x86_64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.2/provider-cursor-0.1.2-darwin-x86_64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "32374013b4689d984ece140a4366fd4fc94da4482cfeb46797c9cb2e9de510bc"
+            },
+            "linux-aarch64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.2/provider-cursor-0.1.2-linux-aarch64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "b4a900eec338332f1ea5b50cd071dad75ac6325dcfcb4e8d80630fa0714dfaa0"
+            },
+            "linux-x86_64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.2/provider-cursor-0.1.2-linux-x86_64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "58eaf27de1ff1c8cbb1080e5c5622d139c63f6eb725ada301874338364ffa26b"
+            }
+          }
+        },
+        "id": "cursor",
+        "license": "Apache-2.0",
+        "name": "Cursor",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.2"
+      },
+      "host": {
+        "assets": {
+          "icon": "icon.svg",
+          "license": "LICENSE",
+          "readme": "README.md"
+        },
+        "compatibility": {
+          "min_app_version": "0.16.0"
+        },
+        "publisher": "cadencr"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "48ec2be1c70e02ee9ad989ffe434d2add92def99",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/provider-cursor/v0.1.2"
+  }
+}

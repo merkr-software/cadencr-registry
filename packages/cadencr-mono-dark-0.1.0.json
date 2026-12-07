@@ -1,0 +1,24 @@
+{
+  "kind": "theme",
+  "package": {
+    "host": {
+      "compatibility": {
+        "min_app_version": "0.15.0"
+      },
+      "publisher": "cadencr"
+    },
+    "theme": {
+      "description": "CadencR Dark in neutral monochrome graphite, charcoal, and crisp bone-white actions",
+      "distribution": {
+        "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-mono-dark%2Fv0.1.0/theme-cadencr-mono-dark-0.1.0.tar.gz",
+        "sha256": "87f3600a9672fa6f83045e7767852ccb5608810b6fd94f010e2fda510073ed8e"
+      },
+      "document_version": 1,
+      "id": "cadencr-mono-dark",
+      "license": "Apache-2.0",
+      "name": "CadencR Mono Dark",
+      "repository": "https://github.com/merkr-software/CadencR",
+      "version": "0.1.0"
+    }
+  }
+}

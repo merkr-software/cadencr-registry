@@ -1,0 +1,33 @@
+{
+  "changelog": "Official plugin release plugins/theme-cadencr-amber-dark/v0.1.0",
+  "package": {
+    "kind": "theme",
+    "package": {
+      "host": {
+        "compatibility": {
+          "min_app_version": "0.15.0"
+        },
+        "publisher": "cadencr"
+      },
+      "theme": {
+        "description": "CadencR Dark with warm obsidian-stone surfaces and burnished amber gold actions",
+        "distribution": {
+          "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-amber-dark%2Fv0.1.0/theme-cadencr-amber-dark-0.1.0.tar.gz",
+          "sha256": "de60fac36c49e86772b4d487c0c4c5c9a9d536794e1af0648536b2e4e19513c3"
+        },
+        "document_version": 1,
+        "id": "cadencr-amber-dark",
+        "license": "Apache-2.0",
+        "name": "CadencR Amber Dark",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.0"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "48ec2be1c70e02ee9ad989ffe434d2add92def99",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/theme-cadencr-amber-dark/v0.1.0"
+  }
+}

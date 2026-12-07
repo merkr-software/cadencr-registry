@@ -1,0 +1,24 @@
+{
+  "kind": "theme",
+  "package": {
+    "host": {
+      "compatibility": {
+        "min_app_version": "0.15.0"
+      },
+      "publisher": "cadencr"
+    },
+    "theme": {
+      "description": "CadencR Light in neutral monochrome alabaster, cool gray, and carbon-black actions",
+      "distribution": {
+        "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-mono-light%2Fv0.1.0/theme-cadencr-mono-light-0.1.0.tar.gz",
+        "sha256": "024ea7bbc70b16a3d65e50f11de7ae9f6305b114d7398e9a1f466ea068d5554f"
+      },
+      "document_version": 1,
+      "id": "cadencr-mono-light",
+      "license": "Apache-2.0",
+      "name": "CadencR Mono Light",
+      "repository": "https://github.com/merkr-software/CadencR",
+      "version": "0.1.0"
+    }
+  }
+}
