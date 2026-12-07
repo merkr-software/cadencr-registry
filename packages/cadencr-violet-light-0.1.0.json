@@ -1,0 +1,24 @@
+{
+  "kind": "theme",
+  "package": {
+    "host": {
+      "compatibility": {
+        "min_app_version": "0.15.0"
+      },
+      "publisher": "cadencr"
+    },
+    "theme": {
+      "description": "CadencR Light with soft alabaster-lilac paper and deep royal violet actions",
+      "distribution": {
+        "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-violet-light%2Fv0.1.0/theme-cadencr-violet-light-0.1.0.tar.gz",
+        "sha256": "bd2b488b00323626b99b9f6655043d5c320248189464cea1226f6db479c07352"
+      },
+      "document_version": 1,
+      "id": "cadencr-violet-light",
+      "license": "Apache-2.0",
+      "name": "CadencR Violet Light",
+      "repository": "https://github.com/merkr-software/CadencR",
+      "version": "0.1.0"
+    }
+  }
+}
