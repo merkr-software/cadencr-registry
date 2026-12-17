@@ -1,0 +1,57 @@
+{
+  "changelog": "Opt into host prewarming so new Cursor conversations open their ACP session ahead of the first prompt, reuse the native MCP inventory per workspace for 60 seconds when .cursor/mcp.json is unchanged, and skip redundant model and effort configuration calls when session/new already selects them.",
+  "package": {
+    "kind": "provider",
+    "package": {
+      "agent": {
+        "description": "External Cadencr provider connector for the Cursor Agent CLI (ACP proxy)",
+        "distribution": {
+          "binary": {
+            "darwin-aarch64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.3/provider-cursor-0.1.3-darwin-aarch64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "fc07b2d5b5803d42562a7199e7f9a70feab3b3616861c9e9535314260df2ebf8"
+            },
+            "darwin-x86_64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.3/provider-cursor-0.1.3-darwin-x86_64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "dde32dc358b44c8c3e2985417a01eb8237340784f8b9d3ddbafb2e5374b373f3"
+            },
+            "linux-aarch64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.3/provider-cursor-0.1.3-linux-aarch64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "22869a9fb774455bd7cf4433a081e3c2513bf457ec426d5e95ad4e5c27a1d24d"
+            },
+            "linux-x86_64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.3/provider-cursor-0.1.3-linux-x86_64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "e455bf0da89405d81d8fbd9caa4c09636da924beb58a22c874584426c8306197"
+            }
+          }
+        },
+        "id": "cursor",
+        "license": "Apache-2.0",
+        "name": "Cursor",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.3"
+      },
+      "host": {
+        "assets": {
+          "icon": "icon.svg",
+          "license": "LICENSE",
+          "readme": "README.md"
+        },
+        "compatibility": {
+          "min_app_version": "0.16.0"
+        },
+        "publisher": "cadencr"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "ec0453e9c6d52ef3c05cc27594ea18fd8a374b9b",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/provider-cursor/v0.1.3"
+  }
+}
