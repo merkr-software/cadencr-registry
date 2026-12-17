@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "package": {
+    "kind": "tab",
+    "package": {
+      "tab": {
+        "id": "steno",
+        "name": "Sténo",
+        "description": "Browse, search and read your Sténo meetings, start or stop listening, and copy a ready-made request for your agent.",
+        "version": "0.1.1",
+        "repository": "https://github.com/GetSteno/steno-cadencr",
+        "license": "MIT",
+        "api_version": 1,
+        "distribution": {
+          "archive": "https://github.com/GetSteno/steno-cadencr/releases/download/v0.1.1/tab.tar.gz",
+          "sha256": "f39b0dba7e5392d175ee340f4a892c567f497cb86090a2257055e8d1902f4b87"
+        }
+      },
+      "host": {
+        "publisher": "getsteno",
+        "compatibility": {
+          "min_app_version": "0.16.0"
+        }
+      }
+    }
+  },
+  "source": {
+    "repository": "https://github.com/GetSteno/steno-cadencr",
+    "commit": "209f555354ef773101ab34fe27bef5a7f03a0e81",
+    "tag": "v0.1.1"
+  },
+  "changelog": "First version: browse, search and read your Sténo meetings (participants, decisions, actions, summary, paged transcript), start or stop listening with a title and a Sténo project, and copy a ready-made request for the agent. Published from an immutable GitHub release."
+}
