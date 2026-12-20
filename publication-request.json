@@ -3,8 +3,8 @@
   "repository": "merkr-software/cadencr-registry",
   "key_id": "cadencr-registry-1",
   "discovery_branch": "marketplace-v2-admin",
-  "generated_at": "2026-12-07T22:55:10Z",
-  "expires_at": "2026-12-20T22:55:10Z",
+  "generated_at": "2026-12-20T09:32:31Z",
+  "expires_at": "2027-01-02T09:32:31Z",
   "previous_index": "publication/previous-index.json",
   "public_key": "publication/public.pem",
   "trust": {
@@ -15,44 +15,20 @@
   },
   "publications": [
     {
-      "submission": "submissions/antigravity-0.1.1.json",
-      "registry_commit": "7361486add5b73a579b7f38852f593a0d519003c"
+      "submission": "submissions/antigravity-0.1.2.json",
+      "registry_commit": "0781a4f5e6901e8931c24bd0149ece2c02d364a5"
     },
     {
-      "submission": "submissions/cursor-0.1.2.json",
-      "registry_commit": "7361486add5b73a579b7f38852f593a0d519003c"
+      "submission": "submissions/cursor-0.1.3.json",
+      "registry_commit": "0781a4f5e6901e8931c24bd0149ece2c02d364a5"
     },
     {
-      "submission": "submissions/cadencr-mono-dark-0.1.0.json",
-      "registry_commit": "7361486add5b73a579b7f38852f593a0d519003c"
+      "submission": "submissions/antigravity-0.1.3.json",
+      "registry_commit": "40d8987d68978a011e206860f9c90ddea8e53fa4"
     },
     {
-      "submission": "submissions/cadencr-mono-light-0.1.0.json",
-      "registry_commit": "7361486add5b73a579b7f38852f593a0d519003c"
-    },
-    {
-      "submission": "submissions/cadencr-cobalt-dark-0.1.0.json",
-      "registry_commit": "7361486add5b73a579b7f38852f593a0d519003c"
-    },
-    {
-      "submission": "submissions/cadencr-cobalt-light-0.1.0.json",
-      "registry_commit": "7361486add5b73a579b7f38852f593a0d519003c"
-    },
-    {
-      "submission": "submissions/cadencr-amber-dark-0.1.0.json",
-      "registry_commit": "7361486add5b73a579b7f38852f593a0d519003c"
-    },
-    {
-      "submission": "submissions/cadencr-amber-light-0.1.0.json",
-      "registry_commit": "7361486add5b73a579b7f38852f593a0d519003c"
-    },
-    {
-      "submission": "submissions/cadencr-violet-dark-0.1.0.json",
-      "registry_commit": "7361486add5b73a579b7f38852f593a0d519003c"
-    },
-    {
-      "submission": "submissions/cadencr-violet-light-0.1.0.json",
-      "registry_commit": "7361486add5b73a579b7f38852f593a0d519003c"
+      "submission": "submissions/cursor-0.1.4.json",
+      "registry_commit": "40d8987d68978a011e206860f9c90ddea8e53fa4"
     }
   ],
   "provider_handoffs": []
