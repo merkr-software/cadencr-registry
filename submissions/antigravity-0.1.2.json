@@ -1,0 +1,57 @@
+{
+  "changelog": "Opt into host prewarming while deleting unused unprompted agy sessions on close, report the installed agy version and support updates from provider settings, fail pending host requests promptly when agy exits, and poll journals only while background work is pending.",
+  "package": {
+    "kind": "provider",
+    "package": {
+      "agent": {
+        "description": "Use the Google Antigravity CLI as a CadencR agent through ACP. Requires a local installation of agy.",
+        "distribution": {
+          "binary": {
+            "darwin-aarch64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-antigravity%2Fv0.1.2/provider-antigravity-0.1.2-darwin-aarch64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "720d55ee0d1c87193b02e181e300befba019c690dea9b75cbe0157e4189eca69"
+            },
+            "darwin-x86_64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-antigravity%2Fv0.1.2/provider-antigravity-0.1.2-darwin-x86_64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "184ba513a26ea80f817acdf7e16f389ffbb204882df10a1f98a42d788db066ea"
+            },
+            "linux-aarch64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-antigravity%2Fv0.1.2/provider-antigravity-0.1.2-linux-aarch64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "dd85264b847fc070c0b7e0430a32b8cdc768c2cb173d6917944d568fb84e7904"
+            },
+            "linux-x86_64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-antigravity%2Fv0.1.2/provider-antigravity-0.1.2-linux-x86_64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "2c76a4cd61047d1ceb1a2f783e492e6faf8dc0a053e986db63aa128143e2f7a3"
+            }
+          }
+        },
+        "id": "antigravity",
+        "license": "Apache-2.0",
+        "name": "Google Antigravity",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.2"
+      },
+      "host": {
+        "assets": {
+          "icon": "icon.svg",
+          "license": "LICENSE",
+          "readme": "README.md"
+        },
+        "compatibility": {
+          "min_app_version": "0.16.4"
+        },
+        "publisher": "cadencr"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "ec0453e9c6d52ef3c05cc27594ea18fd8a374b9b",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/provider-antigravity/v0.1.2"
+  }
+}
