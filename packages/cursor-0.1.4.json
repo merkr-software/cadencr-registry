@@ -1,0 +1,48 @@
+{
+  "kind": "provider",
+  "package": {
+    "agent": {
+      "description": "External Cadencr provider connector for the Cursor Agent CLI (ACP proxy)",
+      "distribution": {
+        "binary": {
+          "darwin-aarch64": {
+            "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.4/provider-cursor-0.1.4-darwin-aarch64.tar.gz",
+            "cmd": "bin/provider",
+            "sha256": "a0a9e98f3746413a71e1bececd345e145e3088d871cea10dda9436d74545a924"
+          },
+          "darwin-x86_64": {
+            "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.4/provider-cursor-0.1.4-darwin-x86_64.tar.gz",
+            "cmd": "bin/provider",
+            "sha256": "58936cf439aef4147fe48715e92a354fa56cb4d304752f9254b63997d17bb8d0"
+          },
+          "linux-aarch64": {
+            "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.4/provider-cursor-0.1.4-linux-aarch64.tar.gz",
+            "cmd": "bin/provider",
+            "sha256": "5d4a7c43f974b491c4ff8b305a8c4e6ccd91ad3729b1f97b6f56d23a375d760d"
+          },
+          "linux-x86_64": {
+            "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.4/provider-cursor-0.1.4-linux-x86_64.tar.gz",
+            "cmd": "bin/provider",
+            "sha256": "f1801682194e7e7949129e18c318fc952ebf4da4af1fb84084ec40f5c0ff5503"
+          }
+        }
+      },
+      "id": "cursor",
+      "license": "Apache-2.0",
+      "name": "Cursor",
+      "repository": "https://github.com/merkr-software/CadencR",
+      "version": "0.1.4"
+    },
+    "host": {
+      "assets": {
+        "icon": "icon.svg",
+        "license": "LICENSE",
+        "readme": "README.md"
+      },
+      "compatibility": {
+        "min_app_version": "0.16.0"
+      },
+      "publisher": "cadencr"
+    }
+  }
+}
