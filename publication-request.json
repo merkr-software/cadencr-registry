@@ -3,8 +3,8 @@
   "repository": "merkr-software/cadencr-registry",
   "key_id": "cadencr-registry-1",
   "discovery_branch": "marketplace-v2-admin",
-  "generated_at": "2026-12-20T09:32:31Z",
-  "expires_at": "2027-01-02T09:32:31Z",
+  "generated_at": "2026-12-21T07:03:04Z",
+  "expires_at": "2027-01-03T07:03:04Z",
   "previous_index": "publication/previous-index.json",
   "public_key": "publication/public.pem",
   "trust": {
@@ -15,20 +15,12 @@
   },
   "publications": [
     {
-      "submission": "submissions/antigravity-0.1.2.json",
-      "registry_commit": "0781a4f5e6901e8931c24bd0149ece2c02d364a5"
+      "submission": "publication/submissions/pi-0.6.1.json",
+      "registry_commit": "fbfca3fa59d0969ad83d447f03287755b8168711"
     },
     {
-      "submission": "submissions/cursor-0.1.3.json",
-      "registry_commit": "0781a4f5e6901e8931c24bd0149ece2c02d364a5"
-    },
-    {
-      "submission": "submissions/antigravity-0.1.3.json",
-      "registry_commit": "40d8987d68978a011e206860f9c90ddea8e53fa4"
-    },
-    {
-      "submission": "submissions/cursor-0.1.4.json",
-      "registry_commit": "40d8987d68978a011e206860f9c90ddea8e53fa4"
+      "submission": "submissions/steno-0.1.1.json",
+      "registry_commit": "18461fdd725fac9654e403245cfee7fe82dac6c2"
     }
   ],
   "provider_handoffs": []
