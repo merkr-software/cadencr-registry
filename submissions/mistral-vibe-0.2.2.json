@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "package": {
+    "kind": "provider",
+    "package": {
+      "agent": {
+        "id": "mistral-vibe",
+        "name": "Mistral Vibe",
+        "version": "0.2.2",
+        "description": "Mistral Vibe coding agent, bridged to CadencR through its native ACP binary vibe-acp.",
+        "authors": [
+          "edjubert"
+        ],
+        "license": "Apache-2.0",
+        "repository": "https://github.com/edjubert/cadencr-plugin-provider-vibe",
+        "website": "https://mistral.ai/vibe",
+        "distribution": {
+          "binary": {
+            "darwin-aarch64": {
+              "archive": "https://github.com/edjubert/cadencr-plugin-provider-vibe/releases/download/v0.2.2/provider-mistral-vibe-0.2.2-darwin-aarch64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "81c7da2dd4d63a7269f59e70919d8fe8d43bfb312676d3939d899f36e90a5505"
+            }
+          }
+        }
+      },
+      "host": {
+        "publisher": "edjubert",
+        "compatibility": {
+          "min_app_version": "0.16.0"
+        },
+        "assets": {
+          "icon": "icon.svg",
+          "readme": "README.md",
+          "license": "LICENSE"
+        }
+      }
+    }
+  },
+  "source": {
+    "repository": "https://github.com/edjubert/cadencr-plugin-provider-vibe",
+    "commit": "c1e3e799b0d607ec37048d102ea81bbf96a6cbb1",
+    "tag": "v0.2.2"
+  },
+  "changelog": "Translate Vibe per-model _meta.thinking_levels into CadencR effort metadata so compatible models expose thinking-level controls. Preserve existing CadencR metadata and the live thinking option id while categorizing it as thought_level."
+}
