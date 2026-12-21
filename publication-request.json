@@ -2,9 +2,9 @@
   "schema_version": 2,
   "repository": "merkr-software/cadencr-registry",
   "key_id": "cadencr-registry-1",
-  "discovery_branch": "marketplace-v2-admin",
-  "generated_at": "2026-12-21T07:03:04Z",
-  "expires_at": "2027-01-03T07:03:04Z",
+  "discovery_branch": "marketplace-v2-media",
+  "generated_at": "2026-12-21T21:27:56Z",
+  "expires_at": "2027-01-03T21:27:56Z",
   "previous_index": "publication/previous-index.json",
   "public_key": "publication/public.pem",
   "trust": {
@@ -15,12 +15,60 @@
   },
   "publications": [
     {
-      "submission": "publication/submissions/pi-0.6.1.json",
-      "registry_commit": "fbfca3fa59d0969ad83d447f03287755b8168711"
+      "submission": "submissions/cursor-0.1.5.json",
+      "registry_commit": "82d4f95075eb8986d4453a411a682e6082bf1781"
     },
     {
-      "submission": "submissions/steno-0.1.1.json",
-      "registry_commit": "18461fdd725fac9654e403245cfee7fe82dac6c2"
+      "submission": "submissions/antigravity-0.1.4.json",
+      "registry_commit": "82d4f95075eb8986d4453a411a682e6082bf1781"
+    },
+    {
+      "submission": "submissions/typescript-language-server-0.1.1.json",
+      "registry_commit": "82d4f95075eb8986d4453a411a682e6082bf1781"
+    },
+    {
+      "submission": "submissions/graphite-0.1.1.json",
+      "registry_commit": "82d4f95075eb8986d4453a411a682e6082bf1781"
+    },
+    {
+      "submission": "submissions/ember-0.1.1.json",
+      "registry_commit": "82d4f95075eb8986d4453a411a682e6082bf1781"
+    },
+    {
+      "submission": "submissions/fjord-0.1.1.json",
+      "registry_commit": "82d4f95075eb8986d4453a411a682e6082bf1781"
+    },
+    {
+      "submission": "submissions/cadencr-mono-dark-0.1.1.json",
+      "registry_commit": "82d4f95075eb8986d4453a411a682e6082bf1781"
+    },
+    {
+      "submission": "submissions/cadencr-mono-light-0.1.1.json",
+      "registry_commit": "82d4f95075eb8986d4453a411a682e6082bf1781"
+    },
+    {
+      "submission": "submissions/cadencr-cobalt-dark-0.1.1.json",
+      "registry_commit": "82d4f95075eb8986d4453a411a682e6082bf1781"
+    },
+    {
+      "submission": "submissions/cadencr-cobalt-light-0.1.1.json",
+      "registry_commit": "82d4f95075eb8986d4453a411a682e6082bf1781"
+    },
+    {
+      "submission": "submissions/cadencr-amber-dark-0.1.1.json",
+      "registry_commit": "82d4f95075eb8986d4453a411a682e6082bf1781"
+    },
+    {
+      "submission": "submissions/cadencr-amber-light-0.1.1.json",
+      "registry_commit": "82d4f95075eb8986d4453a411a682e6082bf1781"
+    },
+    {
+      "submission": "submissions/cadencr-violet-dark-0.1.1.json",
+      "registry_commit": "82d4f95075eb8986d4453a411a682e6082bf1781"
+    },
+    {
+      "submission": "submissions/cadencr-violet-light-0.1.1.json",
+      "registry_commit": "82d4f95075eb8986d4453a411a682e6082bf1781"
     }
   ],
   "provider_handoffs": []
