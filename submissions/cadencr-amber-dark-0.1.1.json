@@ -1,0 +1,72 @@
+{
+  "changelog": "Official plugin release plugins/theme-cadencr-amber-dark/v0.1.1",
+  "media": {
+    "gallery": [
+      {
+        "caption": "Agent conversation in CadencR Amber Dark: a Claude Code reply with a TypeScript code block.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "81e487f69b8fb6858aebb348bb7cd1dc653fb4e665fddb2b6a28c03a35f9a63b",
+        "size": 203950,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-amber-dark%2Fv0.1.1/media-gallery-1.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Git changes in CadencR Amber Dark: the agent's edit shown as a highlighted unified diff.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "d0ea0d133660fcc0ae465a6cfaaf3f9fccaebdaf8a5d7c875948fc06bea35598",
+        "size": 163056,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-amber-dark%2Fv0.1.1/media-gallery-2.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Code editor in CadencR Amber Dark: a TypeScript file next to the project file tree.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "b45641860fbc12e6cb17cefcfc7c54f6f146be30788970b47c2211a587e078bc",
+        "size": 199492,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-amber-dark%2Fv0.1.1/media-gallery-3.webp",
+        "width": 2880
+      }
+    ],
+    "icon": {
+      "height": 512,
+      "media_type": "image/png",
+      "sha256": "9c22e73aea53118852b09e77a65a6ae58a8247af488623aeae258cd822021a2b",
+      "size": 39352,
+      "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-amber-dark%2Fv0.1.1/media-icon.png",
+      "width": 512
+    }
+  },
+  "package": {
+    "kind": "theme",
+    "package": {
+      "host": {
+        "compatibility": {
+          "min_app_version": "0.15.0"
+        },
+        "publisher": "cadencr"
+      },
+      "theme": {
+        "description": "CadencR Dark with warm obsidian-stone surfaces and burnished amber gold actions",
+        "distribution": {
+          "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-amber-dark%2Fv0.1.1/theme-cadencr-amber-dark-0.1.1.tar.gz",
+          "sha256": "de60fac36c49e86772b4d487c0c4c5c9a9d536794e1af0648536b2e4e19513c3"
+        },
+        "document_version": 1,
+        "id": "cadencr-amber-dark",
+        "license": "Apache-2.0",
+        "name": "CadencR Amber Dark",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.1"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "4978a764dc7c640963baa2f01e1afff205f9157e",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/theme-cadencr-amber-dark/v0.1.1"
+  }
+}

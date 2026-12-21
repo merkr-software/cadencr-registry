@@ -1,0 +1,72 @@
+{
+  "changelog": "Official plugin release plugins/theme-cadencr-violet-light/v0.1.1",
+  "media": {
+    "gallery": [
+      {
+        "caption": "Agent conversation in CadencR Violet Light: a Claude Code reply with a TypeScript code block.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "b021d7d37a9112d9a02bcb4030f95040abcf009d794a552f739c6663121f4d24",
+        "size": 198786,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-violet-light%2Fv0.1.1/media-gallery-1.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Git changes in CadencR Violet Light: the agent's edit shown as a highlighted unified diff.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "26be06f70e090845b0a660b227fdd710eb55ec4ac033e276ecd10ce9a5159b38",
+        "size": 157216,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-violet-light%2Fv0.1.1/media-gallery-2.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Code editor in CadencR Violet Light: a TypeScript file next to the project file tree.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "7ae87619c8355bae717b5c9ff84a314c0fb26f7ecccd0325d52254e172b18384",
+        "size": 188840,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-violet-light%2Fv0.1.1/media-gallery-3.webp",
+        "width": 2880
+      }
+    ],
+    "icon": {
+      "height": 512,
+      "media_type": "image/png",
+      "sha256": "e6e6ecdc7806acf084ef3ceef4296371c2c74c94bbd05e92146355714332028e",
+      "size": 36985,
+      "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-violet-light%2Fv0.1.1/media-icon.png",
+      "width": 512
+    }
+  },
+  "package": {
+    "kind": "theme",
+    "package": {
+      "host": {
+        "compatibility": {
+          "min_app_version": "0.15.0"
+        },
+        "publisher": "cadencr"
+      },
+      "theme": {
+        "description": "CadencR Light with soft alabaster-lilac paper and deep royal violet actions",
+        "distribution": {
+          "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-violet-light%2Fv0.1.1/theme-cadencr-violet-light-0.1.1.tar.gz",
+          "sha256": "bd2b488b00323626b99b9f6655043d5c320248189464cea1226f6db479c07352"
+        },
+        "document_version": 1,
+        "id": "cadencr-violet-light",
+        "license": "Apache-2.0",
+        "name": "CadencR Violet Light",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.1"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "4978a764dc7c640963baa2f01e1afff205f9157e",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/theme-cadencr-violet-light/v0.1.1"
+  }
+}

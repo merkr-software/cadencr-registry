@@ -1,0 +1,72 @@
+{
+  "changelog": "Official plugin release plugins/theme-cadencr-cobalt-light/v0.1.1",
+  "media": {
+    "gallery": [
+      {
+        "caption": "Agent conversation in CadencR Cobalt Light: a Claude Code reply with a TypeScript code block.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "59c9269ad41570486def02f5bedbe7ed79ea34673e730cfaacad32fedac93536",
+        "size": 204008,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-cobalt-light%2Fv0.1.1/media-gallery-1.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Git changes in CadencR Cobalt Light: the agent's edit shown as a highlighted unified diff.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "62fd2ed7d227d7986eeb0fd2756a02f5faa85fd5d0e3d732c3d76f9b7d80fe79",
+        "size": 160934,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-cobalt-light%2Fv0.1.1/media-gallery-2.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Code editor in CadencR Cobalt Light: a TypeScript file next to the project file tree.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "2c7900824890a58f53a356357cfa5985568e64fb154d62595cf98d361a2ddc33",
+        "size": 195730,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-cobalt-light%2Fv0.1.1/media-gallery-3.webp",
+        "width": 2880
+      }
+    ],
+    "icon": {
+      "height": 512,
+      "media_type": "image/png",
+      "sha256": "da10f17324aa59a2114cee748c786be8c38b13edf7223247fec3a856edd3ff92",
+      "size": 37270,
+      "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-cobalt-light%2Fv0.1.1/media-icon.png",
+      "width": 512
+    }
+  },
+  "package": {
+    "kind": "theme",
+    "package": {
+      "host": {
+        "compatibility": {
+          "min_app_version": "0.15.0"
+        },
+        "publisher": "cadencr"
+      },
+      "theme": {
+        "description": "CadencR Light with cool ice-white paper and deep precision cobalt blue actions",
+        "distribution": {
+          "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-cobalt-light%2Fv0.1.1/theme-cadencr-cobalt-light-0.1.1.tar.gz",
+          "sha256": "67f6080ee23f96bd4fe45ceba42e3e00dbc36f25242b30c8940ebd99d1634dc1"
+        },
+        "document_version": 1,
+        "id": "cadencr-cobalt-light",
+        "license": "Apache-2.0",
+        "name": "CadencR Cobalt Light",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.1"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "4978a764dc7c640963baa2f01e1afff205f9157e",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/theme-cadencr-cobalt-light/v0.1.1"
+  }
+}

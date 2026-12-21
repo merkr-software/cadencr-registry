@@ -1,0 +1,96 @@
+{
+  "changelog": "Publish verified marketplace listing media (official Google Antigravity icon and screenshots) for the marketplace-v2-media catalog channel.",
+  "media": {
+    "gallery": [
+      {
+        "caption": "A Google Antigravity conversation in Cadencr: Gemini edits the project and replies with the new function.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "f6f0c910cb00a7f23380050577d19fe2590ad496abc57f3f544ba9fac2ed63b2",
+        "size": 169030,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-antigravity%2Fv0.1.4/media-gallery-1.webp",
+        "width": 2880
+      },
+      {
+        "caption": "The model picker lists the models of the installed Antigravity CLI.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "7e27cf4a82d586de09e88cbfe9b757ef8133d442ce1c14e98941261a2024e5c6",
+        "size": 183692,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-antigravity%2Fv0.1.4/media-gallery-2.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Antigravity autonomy modes in the composer: Default, Accept edits, Auto and Plan.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "f09670e1ff7b8d8ee0a5579d88160e5a0245748bde98f443647b8678bd3d22a6",
+        "size": 182052,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-antigravity%2Fv0.1.4/media-gallery-3.webp",
+        "width": 2880
+      }
+    ],
+    "icon": {
+      "height": 512,
+      "media_type": "image/png",
+      "sha256": "2ad2587795489383794e7d1b2a3014b994a9432c996302668065e2b58394cdb5",
+      "size": 62259,
+      "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-antigravity%2Fv0.1.4/media-icon.png",
+      "width": 512
+    }
+  },
+  "package": {
+    "kind": "provider",
+    "package": {
+      "agent": {
+        "description": "Use the Google Antigravity CLI as a CadencR agent through ACP. Requires a local installation of agy.",
+        "distribution": {
+          "binary": {
+            "darwin-aarch64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-antigravity%2Fv0.1.4/provider-antigravity-0.1.4-darwin-aarch64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "e84125a75fa7fa5a98314b831779e3e33cb34c5af31347636c8100c63c67428a"
+            },
+            "darwin-x86_64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-antigravity%2Fv0.1.4/provider-antigravity-0.1.4-darwin-x86_64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "244ac24b33fcd3d42b9ef6d0e3197c7bbdaa066d6172d0077cc978c6384052cd"
+            },
+            "linux-aarch64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-antigravity%2Fv0.1.4/provider-antigravity-0.1.4-linux-aarch64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "e4ef71d717a0cc80eeabb48501b814023fc227d6d7f67ffb3419744eb54c8df0"
+            },
+            "linux-x86_64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-antigravity%2Fv0.1.4/provider-antigravity-0.1.4-linux-x86_64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "d69b3324a0e7c882891f1e1d8097dc3d81eb5716197410ebb0cda02be32fbbdd"
+            }
+          }
+        },
+        "id": "antigravity",
+        "license": "Apache-2.0",
+        "name": "Google Antigravity",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.4"
+      },
+      "host": {
+        "assets": {
+          "icon": "icon.svg",
+          "license": "LICENSE",
+          "readme": "README.md"
+        },
+        "compatibility": {
+          "min_app_version": "0.16.4"
+        },
+        "publisher": "cadencr"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "4978a764dc7c640963baa2f01e1afff205f9157e",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/provider-antigravity/v0.1.4"
+  }
+}

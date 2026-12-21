@@ -1,0 +1,72 @@
+{
+  "changelog": "Official plugin release plugins/theme-cadencr-mono-light/v0.1.1",
+  "media": {
+    "gallery": [
+      {
+        "caption": "Agent conversation in CadencR Mono Light: a Claude Code reply with a TypeScript code block.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "cf8dcaaebf50503c520eb981dc2fee1bf8f5166d844b7afa31b58726dfe104b7",
+        "size": 192488,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-mono-light%2Fv0.1.1/media-gallery-1.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Git changes in CadencR Mono Light: the agent's edit shown as a highlighted unified diff.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "4c5018115e0c95d4c7c34373c2722bbe263ed09bf3dc2433ceb97cefa489a07c",
+        "size": 157432,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-mono-light%2Fv0.1.1/media-gallery-2.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Code editor in CadencR Mono Light: a TypeScript file next to the project file tree.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "e66b7f5f2293b3847802488dac3ca464e702350e7d068d936a8dab08c1bf3a11",
+        "size": 183004,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-mono-light%2Fv0.1.1/media-gallery-3.webp",
+        "width": 2880
+      }
+    ],
+    "icon": {
+      "height": 512,
+      "media_type": "image/png",
+      "sha256": "42d5079592678ad41d56cdc7abfc94c6185618fe218f93c463bd5a07390e0561",
+      "size": 36832,
+      "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-mono-light%2Fv0.1.1/media-icon.png",
+      "width": 512
+    }
+  },
+  "package": {
+    "kind": "theme",
+    "package": {
+      "host": {
+        "compatibility": {
+          "min_app_version": "0.15.0"
+        },
+        "publisher": "cadencr"
+      },
+      "theme": {
+        "description": "CadencR Light in neutral monochrome alabaster, cool gray, and carbon-black actions",
+        "distribution": {
+          "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-mono-light%2Fv0.1.1/theme-cadencr-mono-light-0.1.1.tar.gz",
+          "sha256": "024ea7bbc70b16a3d65e50f11de7ae9f6305b114d7398e9a1f466ea068d5554f"
+        },
+        "document_version": 1,
+        "id": "cadencr-mono-light",
+        "license": "Apache-2.0",
+        "name": "CadencR Mono Light",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.1"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "4978a764dc7c640963baa2f01e1afff205f9157e",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/theme-cadencr-mono-light/v0.1.1"
+  }
+}

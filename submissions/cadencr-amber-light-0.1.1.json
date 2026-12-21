@@ -1,0 +1,72 @@
+{
+  "changelog": "Official plugin release plugins/theme-cadencr-amber-light/v0.1.1",
+  "media": {
+    "gallery": [
+      {
+        "caption": "Agent conversation in CadencR Amber Light: a Claude Code reply with a TypeScript code block.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "073865264738bea983341d4361023c7c01971cce80b7f225ccfe85f5e0bf372f",
+        "size": 196806,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-amber-light%2Fv0.1.1/media-gallery-1.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Git changes in CadencR Amber Light: the agent's edit shown as a highlighted unified diff.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "a94182096042068aa3c56eb4563d85002ba1d92887944e2ce12c9b098e940fa3",
+        "size": 156616,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-amber-light%2Fv0.1.1/media-gallery-2.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Code editor in CadencR Amber Light: a TypeScript file next to the project file tree.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "7dc0855346780e254cef02ee7a119eccbbed8dbaf2d1408e5d7ff3fd6025cf70",
+        "size": 192078,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-amber-light%2Fv0.1.1/media-gallery-3.webp",
+        "width": 2880
+      }
+    ],
+    "icon": {
+      "height": 512,
+      "media_type": "image/png",
+      "sha256": "5d9cbaf7ed15b2395fe7cb036b7e3cfefb0a72471c153200d49fd1338171b700",
+      "size": 38265,
+      "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-amber-light%2Fv0.1.1/media-icon.png",
+      "width": 512
+    }
+  },
+  "package": {
+    "kind": "theme",
+    "package": {
+      "host": {
+        "compatibility": {
+          "min_app_version": "0.15.0"
+        },
+        "publisher": "cadencr"
+      },
+      "theme": {
+        "description": "CadencR Light with warm alabaster paper and rich burnished ochre-amber actions",
+        "distribution": {
+          "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-amber-light%2Fv0.1.1/theme-cadencr-amber-light-0.1.1.tar.gz",
+          "sha256": "3ab4116bfafbe90c9d2aacce3c2cec634b7e328f9bad04d86bf05aa0f7087a1a"
+        },
+        "document_version": 1,
+        "id": "cadencr-amber-light",
+        "license": "Apache-2.0",
+        "name": "CadencR Amber Light",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.1"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "4978a764dc7c640963baa2f01e1afff205f9157e",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/theme-cadencr-amber-light/v0.1.1"
+  }
+}

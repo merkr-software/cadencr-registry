@@ -1,0 +1,72 @@
+{
+  "changelog": "Official plugin release plugins/theme-cadencr-violet-dark/v0.1.1",
+  "media": {
+    "gallery": [
+      {
+        "caption": "Agent conversation in CadencR Violet Dark: a Claude Code reply with a TypeScript code block.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "331bbfc240b029871fda2efbfb454f6ab5b284460c6bd3b191c4b314c9b5fcea",
+        "size": 202224,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-violet-dark%2Fv0.1.1/media-gallery-1.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Git changes in CadencR Violet Dark: the agent's edit shown as a highlighted unified diff.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "14f7d0cc2ab74f5ffcb2618b39b2929c1efd63ea8616598026bd2ae450ad5f13",
+        "size": 159604,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-violet-dark%2Fv0.1.1/media-gallery-2.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Code editor in CadencR Violet Dark: a TypeScript file next to the project file tree.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "72581a9ac030d6a152843b922fffc49dc75dd75d396ca2f94d72b655c46de4b7",
+        "size": 197690,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-violet-dark%2Fv0.1.1/media-gallery-3.webp",
+        "width": 2880
+      }
+    ],
+    "icon": {
+      "height": 512,
+      "media_type": "image/png",
+      "sha256": "1ff3ea1fede0bb212af63d37328207c15f43020d7854a6366fce2257ed9c43fa",
+      "size": 40327,
+      "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-violet-dark%2Fv0.1.1/media-icon.png",
+      "width": 512
+    }
+  },
+  "package": {
+    "kind": "theme",
+    "package": {
+      "host": {
+        "compatibility": {
+          "min_app_version": "0.15.0"
+        },
+        "publisher": "cadencr"
+      },
+      "theme": {
+        "description": "CadencR Dark with cool-ink graphite surfaces and refined iris-violet actions",
+        "distribution": {
+          "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-violet-dark%2Fv0.1.1/theme-cadencr-violet-dark-0.1.1.tar.gz",
+          "sha256": "6d2b4b88b9144b8e78ecbc17ab28ffc34c41e2c9ca906e8939c3cc1a7fe369b1"
+        },
+        "document_version": 1,
+        "id": "cadencr-violet-dark",
+        "license": "Apache-2.0",
+        "name": "CadencR Violet Dark",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.1"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "4978a764dc7c640963baa2f01e1afff205f9157e",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/theme-cadencr-violet-dark/v0.1.1"
+  }
+}

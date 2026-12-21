@@ -1,0 +1,48 @@
+{
+  "kind": "provider",
+  "package": {
+    "agent": {
+      "description": "Use the Google Antigravity CLI as a CadencR agent through ACP. Requires a local installation of agy.",
+      "distribution": {
+        "binary": {
+          "darwin-aarch64": {
+            "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-antigravity%2Fv0.1.4/provider-antigravity-0.1.4-darwin-aarch64.tar.gz",
+            "cmd": "bin/provider",
+            "sha256": "e84125a75fa7fa5a98314b831779e3e33cb34c5af31347636c8100c63c67428a"
+          },
+          "darwin-x86_64": {
+            "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-antigravity%2Fv0.1.4/provider-antigravity-0.1.4-darwin-x86_64.tar.gz",
+            "cmd": "bin/provider",
+            "sha256": "244ac24b33fcd3d42b9ef6d0e3197c7bbdaa066d6172d0077cc978c6384052cd"
+          },
+          "linux-aarch64": {
+            "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-antigravity%2Fv0.1.4/provider-antigravity-0.1.4-linux-aarch64.tar.gz",
+            "cmd": "bin/provider",
+            "sha256": "e4ef71d717a0cc80eeabb48501b814023fc227d6d7f67ffb3419744eb54c8df0"
+          },
+          "linux-x86_64": {
+            "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-antigravity%2Fv0.1.4/provider-antigravity-0.1.4-linux-x86_64.tar.gz",
+            "cmd": "bin/provider",
+            "sha256": "d69b3324a0e7c882891f1e1d8097dc3d81eb5716197410ebb0cda02be32fbbdd"
+          }
+        }
+      },
+      "id": "antigravity",
+      "license": "Apache-2.0",
+      "name": "Google Antigravity",
+      "repository": "https://github.com/merkr-software/CadencR",
+      "version": "0.1.4"
+    },
+    "host": {
+      "assets": {
+        "icon": "icon.svg",
+        "license": "LICENSE",
+        "readme": "README.md"
+      },
+      "compatibility": {
+        "min_app_version": "0.16.4"
+      },
+      "publisher": "cadencr"
+    }
+  }
+}

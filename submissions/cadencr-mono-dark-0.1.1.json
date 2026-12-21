@@ -1,0 +1,72 @@
+{
+  "changelog": "Official plugin release plugins/theme-cadencr-mono-dark/v0.1.1",
+  "media": {
+    "gallery": [
+      {
+        "caption": "Agent conversation in CadencR Mono Dark: a Claude Code reply with a TypeScript code block.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "c8e1578f4ea32703fa4929dd36db0cedb89bfeeee065346dab68e5e607655c30",
+        "size": 191884,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-mono-dark%2Fv0.1.1/media-gallery-1.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Git changes in CadencR Mono Dark: the agent's edit shown as a highlighted unified diff.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "8e1c737faacc08165cc39545b8a8b589793bd5e6be1ca62989bfc5ede5ac8337",
+        "size": 160426,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-mono-dark%2Fv0.1.1/media-gallery-2.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Code editor in CadencR Mono Dark: a TypeScript file next to the project file tree.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "6692b7ca23efb7dd66ad588825168141dd89d2c408dc33369cd623e85cf5d681",
+        "size": 184518,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-mono-dark%2Fv0.1.1/media-gallery-3.webp",
+        "width": 2880
+      }
+    ],
+    "icon": {
+      "height": 512,
+      "media_type": "image/png",
+      "sha256": "be4ca238633dec9eba7658275f7496f4efcecdcccac2d58bb2f0642bbe7b5ea0",
+      "size": 38674,
+      "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-mono-dark%2Fv0.1.1/media-icon.png",
+      "width": 512
+    }
+  },
+  "package": {
+    "kind": "theme",
+    "package": {
+      "host": {
+        "compatibility": {
+          "min_app_version": "0.15.0"
+        },
+        "publisher": "cadencr"
+      },
+      "theme": {
+        "description": "CadencR Dark in neutral monochrome graphite, charcoal, and crisp bone-white actions",
+        "distribution": {
+          "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-mono-dark%2Fv0.1.1/theme-cadencr-mono-dark-0.1.1.tar.gz",
+          "sha256": "87f3600a9672fa6f83045e7767852ccb5608810b6fd94f010e2fda510073ed8e"
+        },
+        "document_version": 1,
+        "id": "cadencr-mono-dark",
+        "license": "Apache-2.0",
+        "name": "CadencR Mono Dark",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.1"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "4978a764dc7c640963baa2f01e1afff205f9157e",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/theme-cadencr-mono-dark/v0.1.1"
+  }
+}
