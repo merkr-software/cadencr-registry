@@ -1,0 +1,72 @@
+{
+  "changelog": "Official plugin release plugins/theme-ember/v0.1.1",
+  "media": {
+    "gallery": [
+      {
+        "caption": "Agent conversation in Ember: a Claude Code reply with a TypeScript code block.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "9988daa5c5198cfab0c67ad5db0a1e1193cb5492af990cc324f2045ad1971581",
+        "size": 208440,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-ember%2Fv0.1.1/media-gallery-1.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Git changes in Ember: the agent's edit shown as a highlighted unified diff.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "ac2512723209b5f3925214a514251060ad80c363d8635262ee79c3209325c7d0",
+        "size": 165620,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-ember%2Fv0.1.1/media-gallery-2.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Code editor in Ember: a TypeScript file next to the project file tree.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "94c6c27cc935e6d861cd9df68c910b67203da9df5ad4661b7bacae86238a0b91",
+        "size": 203636,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-ember%2Fv0.1.1/media-gallery-3.webp",
+        "width": 2880
+      }
+    ],
+    "icon": {
+      "height": 512,
+      "media_type": "image/png",
+      "sha256": "67ecfe2caaf91e9c3e2cc50c99c968bdfd2e7083fcbf353697d4181d1abca87c",
+      "size": 43798,
+      "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-ember%2Fv0.1.1/media-icon.png",
+      "width": 512
+    }
+  },
+  "package": {
+    "kind": "theme",
+    "package": {
+      "host": {
+        "compatibility": {
+          "min_app_version": "0.15.0"
+        },
+        "publisher": "cadencr"
+      },
+      "theme": {
+        "description": "Warm charcoal with copper actions",
+        "distribution": {
+          "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-ember%2Fv0.1.1/theme-ember-0.1.1.tar.gz",
+          "sha256": "1cdc169f0c6b037d6117496c9a7c14423b7a3a12147430c124f7ac09f174c05e"
+        },
+        "document_version": 1,
+        "id": "ember",
+        "license": "Apache-2.0",
+        "name": "Ember",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.1"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "4978a764dc7c640963baa2f01e1afff205f9157e",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/theme-ember/v0.1.1"
+  }
+}

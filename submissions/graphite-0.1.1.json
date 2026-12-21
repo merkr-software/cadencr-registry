@@ -1,0 +1,72 @@
+{
+  "changelog": "Official plugin release plugins/theme-graphite/v0.1.1",
+  "media": {
+    "gallery": [
+      {
+        "caption": "Agent conversation in Graphite: a Claude Code reply with a TypeScript code block.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "f43f6f631904cdd8d8899b14aadb20452af94f96983e929a3e4938c863cfe2e0",
+        "size": 202410,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-graphite%2Fv0.1.1/media-gallery-1.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Git changes in Graphite: the agent's edit shown as a highlighted unified diff.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "561da4c3b5ccc6ec4a58e8f72631a6d8543335f40af2d314ce1172a8cea3ce6b",
+        "size": 162130,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-graphite%2Fv0.1.1/media-gallery-2.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Code editor in Graphite: a TypeScript file next to the project file tree.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "5da32a153fe781907779192012761dbcdd865c5e3868a1441cc5439b6c4f41ef",
+        "size": 194308,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-graphite%2Fv0.1.1/media-gallery-3.webp",
+        "width": 2880
+      }
+    ],
+    "icon": {
+      "height": 512,
+      "media_type": "image/png",
+      "sha256": "1d8b702dced90249cbf47bbc0a61ced9dc9e0d8fdfe8aef68f9f941df2e31552",
+      "size": 43876,
+      "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-graphite%2Fv0.1.1/media-icon.png",
+      "width": 512
+    }
+  },
+  "package": {
+    "kind": "theme",
+    "package": {
+      "host": {
+        "compatibility": {
+          "min_app_version": "0.15.0"
+        },
+        "publisher": "cadencr"
+      },
+      "theme": {
+        "description": "Cool charcoal with blue actions",
+        "distribution": {
+          "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-graphite%2Fv0.1.1/theme-graphite-0.1.1.tar.gz",
+          "sha256": "feb4ba028cbb4abf9014284322d7920ad647e7c26318db586c8a50d9326ceb17"
+        },
+        "document_version": 1,
+        "id": "graphite",
+        "license": "Apache-2.0",
+        "name": "Graphite",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.1"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "4978a764dc7c640963baa2f01e1afff205f9157e",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/theme-graphite/v0.1.1"
+  }
+}

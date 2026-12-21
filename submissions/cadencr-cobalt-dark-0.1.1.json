@@ -1,0 +1,72 @@
+{
+  "changelog": "Official plugin release plugins/theme-cadencr-cobalt-dark/v0.1.1",
+  "media": {
+    "gallery": [
+      {
+        "caption": "Agent conversation in CadencR Cobalt Dark: a Claude Code reply with a TypeScript code block.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "cd19b12a3ab8f5732ad19d5afb213d1f3de76c76558442cf5758274f113447ab",
+        "size": 207522,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-cobalt-dark%2Fv0.1.1/media-gallery-1.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Git changes in CadencR Cobalt Dark: the agent's edit shown as a highlighted unified diff.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "91756abce224879ef4f9d21bf17f1f3b6c55b6cf06753699d290b2954f7ae1e6",
+        "size": 165806,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-cobalt-dark%2Fv0.1.1/media-gallery-2.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Code editor in CadencR Cobalt Dark: a TypeScript file next to the project file tree.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "99333885d0baa4386f9b4fad17bac2cd74c9df226ebfd0c28ecb1f33f6a8d930",
+        "size": 204242,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-cobalt-dark%2Fv0.1.1/media-gallery-3.webp",
+        "width": 2880
+      }
+    ],
+    "icon": {
+      "height": 512,
+      "media_type": "image/png",
+      "sha256": "3bc579c8ca992ea48583589125b520e447f8115041d738b77c244fab8a5d3566",
+      "size": 40190,
+      "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-cobalt-dark%2Fv0.1.1/media-icon.png",
+      "width": 512
+    }
+  },
+  "package": {
+    "kind": "theme",
+    "package": {
+      "host": {
+        "compatibility": {
+          "min_app_version": "0.15.0"
+        },
+        "publisher": "cadencr"
+      },
+      "theme": {
+        "description": "CadencR Dark with cool obsidian-slate surfaces and electric cobalt blue actions",
+        "distribution": {
+          "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Ftheme-cadencr-cobalt-dark%2Fv0.1.1/theme-cadencr-cobalt-dark-0.1.1.tar.gz",
+          "sha256": "2f3e8300f13e7bd92aa4fa1cd5688aabbae83d5c4c88b914eca929fda6aaa899"
+        },
+        "document_version": 1,
+        "id": "cadencr-cobalt-dark",
+        "license": "Apache-2.0",
+        "name": "CadencR Cobalt Dark",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.1"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "4978a764dc7c640963baa2f01e1afff205f9157e",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/theme-cadencr-cobalt-dark/v0.1.1"
+  }
+}
