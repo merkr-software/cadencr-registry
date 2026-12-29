@@ -1,0 +1,24 @@
+{
+  "kind": "page",
+  "package": {
+    "host": {
+      "compatibility": {
+        "min_app_version": "0.18.0"
+      },
+      "publisher": "cadencr"
+    },
+    "tab": {
+      "api_version": 1,
+      "description": "Read, review and merge the pull requests of your projects, answer their issues, and have agents work on both.",
+      "distribution": {
+        "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fpage-github-issues%2Fv0.1.1/page-github-issues-0.1.1.tar.gz",
+        "sha256": "4ccff9908fcacd40a41e282dca5a1f20db852c417070cdeee9663021687fd6f9"
+      },
+      "id": "github-issues",
+      "license": "Apache-2.0",
+      "name": "GitHub",
+      "repository": "https://github.com/merkr-software/CadencR",
+      "version": "0.1.1"
+    }
+  }
+}
