@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "package": {
+    "kind": "tab",
+    "package": {
+      "tab": {
+        "id": "khairan",
+        "name": "Khairan",
+        "description": "Browse, search and read your Khairan meetings, start or stop listening, and copy a ready-made request for your agent.",
+        "version": "0.3.1",
+        "repository": "https://github.com/khairan-app/khairan-cadencr",
+        "license": "MIT",
+        "api_version": 1,
+        "distribution": {
+          "archive": "https://github.com/khairan-app/khairan-cadencr/releases/download/v0.3.1/tab.tar.gz",
+          "sha256": "fed1ac5496dac40213012f243ebfabb79016652f7c2eac4a8f06b218111e1759"
+        }
+      },
+      "host": {
+        "publisher": "khairan-app",
+        "compatibility": {
+          "min_app_version": "0.16.0"
+        }
+      }
+    }
+  },
+  "source": {
+    "repository": "https://github.com/khairan-app/khairan-cadencr",
+    "commit": "10ec21c9cb4cf107d53a5ab94e09fd9bd4a54a0c",
+    "tag": "v0.3.1"
+  },
+  "changelog": "Sténo is now Khairan: this tab replaces the Sténo tab (0.1.1) for Khairan 2.0.0 and later. It runs only the local khairan command, the request to copy names the khairan MCP server, and the notice shown when khairan is not found says how to make the command available. The package carries the MIT license, the README and the licenses of the libraries built into the tab. Published from an immutable GitHub release."
+}
