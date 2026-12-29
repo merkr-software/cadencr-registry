@@ -1,0 +1,72 @@
+{
+  "changelog": "Official plugin release plugins/page-github-issues/v0.1.1",
+  "media": {
+    "gallery": [
+      {
+        "caption": "What an agent found in a pull request, beside the changes. You choose what goes in your review.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "022c07967ec26e206a3a7470cba204b5b6716048a2900ef29df3655828870831",
+        "size": 190064,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fpage-github-issues%2Fv0.1.1/media-gallery-1.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Pull requests by who has the next step, with the reviews that wait for you first.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "dcae757f175cb957061c64bdc5397c000a17a16cd279a556ebe40c60e5f5a1f0",
+        "size": 114344,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fpage-github-issues%2Fv0.1.1/media-gallery-2.webp",
+        "width": 2880
+      },
+      {
+        "caption": "One pull request: its discussion, its checks, its agents, and the way to merge it.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "50f8b75a5f0943307c214d2c3056b8d1ebeed4b58cbf63c1d839b67cc03aac84",
+        "size": 190096,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fpage-github-issues%2Fv0.1.1/media-gallery-3.webp",
+        "width": 2880
+      }
+    ],
+    "icon": {
+      "height": 512,
+      "media_type": "image/png",
+      "sha256": "8100920a0af854e987a9b804f30c7b563b4ae8f3b4b295a432027209ad06bdfa",
+      "size": 17960,
+      "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fpage-github-issues%2Fv0.1.1/media-icon.png",
+      "width": 512
+    }
+  },
+  "package": {
+    "kind": "page",
+    "package": {
+      "host": {
+        "compatibility": {
+          "min_app_version": "0.18.0"
+        },
+        "publisher": "cadencr"
+      },
+      "tab": {
+        "api_version": 1,
+        "description": "Read, review and merge the pull requests of your projects, answer their issues, and have agents work on both.",
+        "distribution": {
+          "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fpage-github-issues%2Fv0.1.1/page-github-issues-0.1.1.tar.gz",
+          "sha256": "4ccff9908fcacd40a41e282dca5a1f20db852c417070cdeee9663021687fd6f9"
+        },
+        "id": "github-issues",
+        "license": "Apache-2.0",
+        "name": "GitHub",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.1"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "b8588d465389505a7a946d23d518a33502a549b9",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/page-github-issues/v0.1.1"
+  }
+}
