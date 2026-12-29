@@ -1,0 +1,24 @@
+{
+  "kind": "tab",
+  "package": {
+    "tab": {
+      "id": "khairan",
+      "name": "Khairan",
+      "description": "Browse, search and read your Khairan meetings, start or stop listening, and copy a ready-made request for your agent.",
+      "version": "0.3.0",
+      "repository": "https://github.com/khairan-app/khairan-cadencr",
+      "license": "MIT",
+      "api_version": 1,
+      "distribution": {
+        "archive": "https://github.com/khairan-app/khairan-cadencr/releases/download/v0.3.0/tab.tar.gz",
+        "sha256": "5ed20bbe4f3accf947a4c0f7572efbe2cca7b0fca76a0e2e19d1c1dbd411e348"
+      }
+    },
+    "host": {
+      "publisher": "khairan-app",
+      "compatibility": {
+        "min_app_version": "0.16.0"
+      }
+    }
+  }
+}
