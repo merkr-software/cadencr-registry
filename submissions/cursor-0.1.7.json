@@ -1,0 +1,96 @@
+{
+  "changelog": "Import the conversations saved by the Cursor CLI and continue them in CadencR 0.18.1 or later, without changing Cursor's files. Conversations of the Cursor editor are not covered. Keep the text and status of todo items when Cursor sends a partial update.",
+  "media": {
+    "gallery": [
+      {
+        "caption": "A Cursor Agent conversation in Cadencr: thinking, file edits and replies with code blocks.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "886feff36a46ea5ea25540abfd1100d2dd217f8b3313717020839771ccc4688f",
+        "size": 148800,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.7/media-gallery-1.webp",
+        "width": 2880
+      },
+      {
+        "caption": "The model picker lists the models of the installed Cursor CLI.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "592200d674ee756aedee3180f098f51ec8bdca0e665bd54a9a814ec35747262a",
+        "size": 144130,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.7/media-gallery-2.webp",
+        "width": 2880
+      },
+      {
+        "caption": "Cursor's Agent, Plan and Ask modes in the composer's autonomy picker.",
+        "height": 1800,
+        "media_type": "image/webp",
+        "sha256": "c3486f62f0a622c84e27461ea2cd2c6984c61bbed9291e0829fefc3d43b634ab",
+        "size": 156666,
+        "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.7/media-gallery-3.webp",
+        "width": 2880
+      }
+    ],
+    "icon": {
+      "height": 512,
+      "media_type": "image/png",
+      "sha256": "587bf6065a1d0b3ae91457d90655cb34e832b1ba793caebd1b012723a2c500b9",
+      "size": 44667,
+      "url": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.7/media-icon.png",
+      "width": 512
+    }
+  },
+  "package": {
+    "kind": "provider",
+    "package": {
+      "agent": {
+        "description": "External Cadencr provider connector for the Cursor Agent CLI (ACP proxy)",
+        "distribution": {
+          "binary": {
+            "darwin-aarch64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.7/provider-cursor-0.1.7-darwin-aarch64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "650f6f86b9d525795e4d0ee57b3aed028e19c57e2cb884862aec7c85e023bb29"
+            },
+            "darwin-x86_64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.7/provider-cursor-0.1.7-darwin-x86_64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "b1893de462c0468eddd56d918f6bea80e9462e9e86d231549314220d7c5c3da0"
+            },
+            "linux-aarch64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.7/provider-cursor-0.1.7-linux-aarch64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "09a98fddae77597696c5341e97810572d4e97a94436fd197e77d150baf26a79f"
+            },
+            "linux-x86_64": {
+              "archive": "https://github.com/merkr-software/CadencR/releases/download/plugins%2Fprovider-cursor%2Fv0.1.7/provider-cursor-0.1.7-linux-x86_64.tar.gz",
+              "cmd": "bin/provider",
+              "sha256": "805becceaae43fd4c9c0efb194b3b05d2d21a187343b2ba6e148733825109886"
+            }
+          }
+        },
+        "id": "cursor",
+        "license": "Apache-2.0",
+        "name": "Cursor",
+        "repository": "https://github.com/merkr-software/CadencR",
+        "version": "0.1.7"
+      },
+      "host": {
+        "assets": {
+          "icon": "icon.svg",
+          "license": "LICENSE",
+          "readme": "README.md"
+        },
+        "compatibility": {
+          "min_app_version": "0.18.0"
+        },
+        "publisher": "cadencr"
+      }
+    }
+  },
+  "schema_version": 2,
+  "source": {
+    "commit": "e437fc3030e312779f813f2e6defc27b113a3c93",
+    "repository": "https://github.com/merkr-software/CadencR",
+    "tag": "plugins/provider-cursor/v0.1.7"
+  }
+}
