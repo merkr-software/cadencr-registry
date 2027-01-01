@@ -1,1 +1,1 @@
-{"signature":{"algorithm":"ed25519","key_id":"cadencr-registry-1","value":"FNDTS3jRctBgypdCNhVZ7Kwfgu4KX9HCQzulgZ0AnNxKBfntVRYQfG9O9x5lxY3RqKkYkqeExdTJkv/guHDGCA=="},"signed":{"entries":[],"expires_at":"2027-01-09T11:56:04Z","generated_at":"2026-12-27T11:56:05Z","schema_version":1}}
+{"signature":{"algorithm":"ed25519","key_id":"cadencr-registry-1","value":"cKkeNUo/SDuSH5a24lwOucEGDPMcPew5G9YtE3X2e4yfdC4erpS1CxaL8h7xlokT9tWc7MR0tn1XXXV3DRXBBg=="},"signed":{"entries":[],"expires_at":"2027-01-14T13:48:01Z","generated_at":"2027-01-01T13:48:02Z","schema_version":1}}
